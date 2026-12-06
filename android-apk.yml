@@ -3,7 +3,7 @@ name: Build Android APK
 on:
   workflow_dispatch:
     inputs:
-      app_url:
+      app_url: https://github.com/azmal4066/Bolt-DIY
         description: 'Public URL of your deployed bolt.diy (e.g. https://bolt.example.com). Falls back to the APP_URL repo variable.'
         required: false
         type: string
