@@ -1,0 +1,17 @@
+{
+  "name": "bolt-diy-android",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Android APK wrapper (Capacitor WebView) for a deployed bolt.diy instance",
+  "scripts": {
+    "prepare:config": "node scripts/prepare-config.mjs",
+    "add:android": "npx cap add android",
+    "patch:android": "node scripts/patch-android.mjs",
+    "sync": "npx cap sync android"
+  },
+  "dependencies": {
+    "@capacitor/android": "^7.4.0",
+    "@capacitor/cli": "^7.4.0",
+    "@capacitor/core": "^7.4.0"
+  }
+}
